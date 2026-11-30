@@ -1,0 +1,29 @@
+{
+  "name": "@technothatch/winsudo",
+  "version": "0.1.0",
+  "description": "sudo for Windows: run PowerShell scripts elevated through a scheduled task, without showing a UAC prompt.",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/server.js",
+  "bin": {
+    "winsudo": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/server.js",
+    "cli": "node dist/cli.js",
+    "test": "vitest run",
+    "test:e2e": "node tests/e2e-elevated.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
